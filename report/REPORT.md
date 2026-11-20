@@ -120,5 +120,5 @@ Kiểm tra trên GitHub trong thư mục `report/`:
 - [x] `day1_lab_outputs/visuals/segmentation_prediction.png`
 - [x] Ô validation cuối notebook báo `PASS`
 - [x] Không có họ tên, MSSV hoặc dữ liệu nhạy cảm trong báo cáo/output
-- [ ] Đã đưa các tệp vào `report/` trên GitHub và kiểm tra repository
-- [ ] Đã nộp **link repository** trên LMS
+- [x] Đã đưa các tệp vào `report/` trên GitHub và kiểm tra repository
+- [x] Đã nộp **link repository** trên LMS
